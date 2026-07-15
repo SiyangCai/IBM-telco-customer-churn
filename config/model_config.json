@@ -1,0 +1,17 @@
+{
+  "random_state": 42,
+  "test_size": 0.2,
+  "threshold": 0.35,
+  "xgboost_params": {
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "n_estimators": 500,
+    "learning_rate": 0.03,
+    "max_depth": 2,
+    "subsample": 0.9,
+    "colsample_bytree": 1.0,
+    "min_child_weight": 1,
+    "gamma": 0.5,
+    "n_jobs": -1
+  }
+}

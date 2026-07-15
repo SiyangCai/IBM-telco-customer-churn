@@ -1,0 +1,11 @@
+pandas
+openpyxl
+numpy
+scikit-learn
+matplotlib
+seaborn
+jupyter
+joblib
+boto3
+sagemaker<3
+xgboost
